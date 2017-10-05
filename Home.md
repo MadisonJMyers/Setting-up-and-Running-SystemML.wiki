@@ -34,11 +34,11 @@ Apache SystemML and Apache Spark are invaluable big data tools, but are sometime
 
 When you have completed this journey, you will understand how to:
 
-+Set up your environment for Apache Spark and SystemML
-+Download data into a Jupyter Notebook using SystemML
-+Use PySpark to load the data into a dataframe
-+Use SystemML to define a Poisson nonnegative matrix factorization (PNMF)
-+Plot your results
+    Set up your environment for Apache Spark and SystemML
+    Download data into a Jupyter Notebook using SystemML
+    Use PySpark to load the data into a dataframe
+    Use SystemML to define a Poisson nonnegative matrix factorization (PNMF)
+    Plot your results
 
 ## Flow
 
